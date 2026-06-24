@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Build Linux Apps with Tux-inspired Linux mascot">
+  <defs>
+    <linearGradient id="bg" x1="80" y1="40" x2="440" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0B1220"/>
+      <stop offset="1" stop-color="#182235"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="132" y1="372" x2="380" y2="430" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1793D1"/>
+      <stop offset="1" stop-color="#22C55E"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="url(#bg)"/>
+  <rect x="94" y="312" width="324" height="112" rx="30" fill="#F8FAFC"/>
+  <path d="M143 387h226v32H143z" fill="url(#blue)"/>
+  <path d="M354 332l49 38-49 38v-24h-67v-28h67z" fill="#22C55E"/>
+
+  <path d="M256 66c-56 0-93 44-93 113v80c0 70 42 111 93 111s93-41 93-111v-80c0-69-37-113-93-113z" fill="#0B0F19"/>
+  <path d="M208 156c-19 22-31 59-31 103 0 61 33 96 79 96s79-35 79-96c0-44-12-81-31-103-7 38-24 57-48 57s-41-19-48-57z" fill="#F8FAFC"/>
+  <ellipse cx="224" cy="142" rx="21" ry="29" fill="#F8FAFC"/>
+  <ellipse cx="288" cy="142" rx="21" ry="29" fill="#F8FAFC"/>
+  <circle cx="226" cy="148" r="7" fill="#0B0F19"/>
+  <circle cx="286" cy="148" r="7" fill="#0B0F19"/>
+  <path d="M232 181c12-10 36-10 48 0l-24 25z" fill="#F59E0B"/>
+  <path d="M185 291c-34 8-57 30-67 67 35 2 65-9 84-31z" fill="#F59E0B"/>
+  <path d="M327 291c34 8 57 30 67 67-35 2-65-9-84-31z" fill="#F59E0B"/>
+  <path d="M174 222c-32 16-52 48-52 86 0 18 5 34 13 48 11-30 31-51 59-64z" fill="#0B0F19"/>
+  <path d="M338 222c32 16 52 48 52 86 0 18-5 34-13 48-11-30-31-51-59-64z" fill="#0B0F19"/>
+  <path d="M203 256h106v22H203z" fill="#1793D1"/>
+  <path d="M218 296h76v18h-76z" fill="#111827"/>
+</svg>

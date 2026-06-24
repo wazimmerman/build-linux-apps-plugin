@@ -1,0 +1,13 @@
+Source: example-app
+Section: utils
+Priority: optional
+Maintainer: Example Maintainer <maintainer@example.com>
+Build-Depends: debhelper-compat (= 13), meson, ninja-build, pkg-config
+Standards-Version: 4.7.0
+Rules-Requires-Root: no
+
+Package: example-app
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends}
+Description: Example Linux desktop app
+ A short package description for the example Linux desktop app.

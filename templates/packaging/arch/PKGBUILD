@@ -1,0 +1,24 @@
+pkgname=example-app
+pkgver=0.1.0
+pkgrel=1
+pkgdesc='Example Linux desktop app'
+arch=('x86_64')
+url='https://example.com/example-app'
+license=('MIT')
+depends=()
+makedepends=('meson' 'ninja' 'pkgconf')
+source=("$pkgname-$pkgver.tar.gz")
+sha256sums=('SKIP')
+
+build() {
+  arch-meson "$pkgname-$pkgver" build
+  meson compile -C build
+}
+
+check() {
+  meson test -C build --print-errorlogs
+}
+
+package() {
+  meson install -C build --destdir "$pkgdir"
+}

@@ -1,0 +1,19 @@
+id: com.example.App
+runtime: org.freedesktop.Platform
+runtime-version: '24.08'
+sdk: org.freedesktop.Sdk
+command: example-app
+finish-args:
+  # Native Wayland plus X11 fallback for Wayland-capable graphical apps.
+  - --socket=wayland
+  - --socket=fallback-x11
+  # Shared memory and GPU acceleration; remove if the app does not need them.
+  - --share=ipc
+  - --device=dri
+modules:
+  - name: example-app
+    buildsystem: meson
+    sources:
+      - type: archive
+        url: https://example.com/example-app-0.1.0.tar.gz
+        sha256: 0000000000000000000000000000000000000000000000000000000000000000

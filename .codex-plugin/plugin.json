@@ -1,0 +1,52 @@
+{
+  "name": "build-linux-apps",
+  "version": "0.2.0+codex.20260624174824",
+  "description": "Build, run, test, debug, package, release, and implement Linux x86-64 desktop apps with GTK, Qt, Flatpak, AppImage, distro packages, compositor compatibility, and broad desktop stack guidance.",
+  "author": {
+    "name": "Local developer"
+  },
+  "license": "MIT",
+  "keywords": [
+    "linux",
+    "desktop",
+    "gtk",
+    "qt",
+    "flatpak",
+    "appimage",
+    "debian",
+    "fedora",
+    "arch",
+    "rpm",
+    "deb",
+    "packaging",
+    "wayland",
+    "x11",
+    "portals",
+    "tauri",
+    "electron",
+    "sdl"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Build Linux Apps",
+    "shortDescription": "Build, debug, package, release, and test Linux desktop apps across GTK, Qt, Flatpak, AppImage, compositors, and major distro families.",
+    "longDescription": "Use Build Linux Apps to create and maintain Linux x86-64 desktop applications with GTK, Qt, Tauri, Electron, or SDL; wire freedesktop integration; package for Arch-based, Debian-based, and RHEL/Fedora-based distributions; produce Flatpak and AppImage builds; inspect portals, Wayland/X11/XWayland behavior, wlroots/GNOME/KDE compatibility, logs, metadata, tests, release validation, and sandbox permissions; and set up project-local build/run workflows for the Codex app.",
+    "developerName": "Local developer",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Build, run, or debug a Linux desktop app.",
+      "Package this app as DEB, RPM, Flatpak, and AppImage.",
+      "Fix Linux desktop metadata, portals, or Wayland/X11/XWayland compositor behavior.",
+      "Validate a Linux app release across Flatpak, AppImage, DEB, RPM, and Arch package checks."
+    ],
+    "brandColor": "#1793D1",
+    "composerIcon": "./assets/build-linux-apps-small.svg",
+    "logo": "./assets/app-icon.svg",
+    "screenshots": []
+  }
+}

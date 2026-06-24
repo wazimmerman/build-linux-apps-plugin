@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Example App
+Comment=Example Linux desktop app
+Exec=example-app
+Icon=com.example.App
+Categories=Utility;
